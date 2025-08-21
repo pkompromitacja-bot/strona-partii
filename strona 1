@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partia Kompromitacja</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        header {
+            background-color: #004080;
+            color: white;
+            padding: 20px 10%;
+            text-align: center;
+        }
+        nav {
+            background-color: #0066cc;
+            padding: 10px 10%;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding: 40px 10%;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h1, h2 {
+            color: #004080;
+        }
+        footer {
+            background-color: #004080;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #0066cc;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        .button:hover {
+            background-color: #004080;
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        form button {
+            padding: 10px 20px;
+            background-color: #0066cc;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        form button:hover {
+            background-color: #004080;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Partia Kompromitacja</h1>
+        <p>Ptak na tak</p>
+    </header>
+
+    <nav>
+        <a href="#home">Strona główna</a>
+        <a href="#about">O nas</a>
+        <a href="#program">Program</a>
+        <a href="#contact">Kontakt</a>
+    </nav>
+
+    <section id="home">
+        <h2>Witamy w Partii Kompromitacja</h2>
+        <p>Nasza partia powstała z myślą o młodych obywatelach, którzy chcą realnie wpływać na życie naszej szkoły. Wierzymy, że każdy głos ma znaczenie, a wspólne działanie przynosi prawdziwe efekty. „Ptak na tak” symbolizuje naszą siłę, jedność i gotowość do działania.</p>
+    </section>
+
+    <section id="about">
+        <h2>O nas</h2>
+        <p>Partia „Kompromitacja” promuje współpracę, rozwój talentów i aktywne uczestnictwo w życiu szkoły. Nasza misja to wprowadzanie zmian odpowiedzialnych i przemyślanych, korzystnych dla całej społeczności szkolnej.</p>
+        <p>Wartości, które wyznajemy: <strong>jedność, odpowiedzialność, kreatywność i współpraca</strong>.</p>
+    </section>
+
+    <section id="program">
+        <h2>Program</h2>
+        <ul>
+            <li>Organizacja wydarzeń integracyjnych i edukacyjnych dla uczniów</li>
+            <li>Wsparcie inicjatyw uczniowskich i kreatywnych projektów</li>
+            <li>Promowanie aktywnego uczestnictwa w życiu szkoły</li>
+            <li>Rozwój talentów i wsparcie dla zajęć pozalekcyjnych</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Kontakt</h2>
+        <form>
+            <input type="text" placeholder="Imię i nazwisko" required>
+            <input type="email" placeholder="Email" required>
+            <textarea rows="5" placeholder="Twoja wiadomość" required></textarea>
+            <button type="submit">Wyślij</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Partia Kompromitacja – Ptakiem na Tak!</p>
+    </footer>
+</body>
+</html>
